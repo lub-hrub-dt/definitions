@@ -1,0 +1,5 @@
+appversion=6.9.30.0
+defversion=6.9.30.1
+defversionrc=6.9.30.1_rc1
+appdate=2026-11-20
+defdate=2026-11-20
